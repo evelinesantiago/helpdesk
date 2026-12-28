@@ -1,6 +1,6 @@
 # 🎫 Helpdesk
 
-![CI](https://github.com/evelinesantiago/helpdesk/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/evelinesantiago/helpdesk/actions/workflows/ci.yml/badge.svg)](https://github.com/evelinesantiago/helpdesk/actions/workflows/ci.yml)
 
 Sistema de chamados internos (help desk): usuários abrem tickets e a equipe de suporte acompanha o atendimento.
 Projeto de portfólio com foco em boas práticas de Engenharia de Software.
